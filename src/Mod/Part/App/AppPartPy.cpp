@@ -58,7 +58,7 @@
 #include <Precision.hxx>
 #include <ShapeFix.hxx>
 #include <ShapeBuild_ReShape.hxx>
-#include <ShapeUpgrade_ShellSewing.hxx>
+//#include <ShapeUpgrade_ShellSewing.hxx>
 #include <Standard_DomainError.hxx>
 #include <Standard_Version.hxx>
 #include <TopExp_Explorer.hxx>
