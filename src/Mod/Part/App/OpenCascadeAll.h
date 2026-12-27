@@ -130,7 +130,7 @@
 
 #include <BRepBndLib.hxx>
 
-#include <BRepBuilderAPI.hxx>
+//#include <BRepBuilderAPI.hxx>
 #include <BRepBuilderAPI_Copy.hxx>
 #include <BRepBuilderAPI_FindPlane.hxx>
 #include <BRepBuilderAPI_GTransform.hxx>
