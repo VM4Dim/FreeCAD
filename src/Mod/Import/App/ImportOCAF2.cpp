@@ -129,7 +129,8 @@ void ImportOCAF2::setImportOptions(ImportOCAFOptions opts)
 void ImportOCAF2::setUseLinkGroup(bool enable)
 {
     options.useLinkGroup = enable;
-    aShapeTool->SetAutoNaming(!enable);
+    // aShapeTool->SetAutoNaming(!enable);
+    const XCAFDoc_ShapeTool::AutoNamingScope aNoNames(aShapeTool, false);
 }
 
 void ImportOCAF2::setMode(int m)
